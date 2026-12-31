@@ -1,5 +1,7 @@
 # Welcome to Selby’s Cyber Notes 👋
 
+<img src="assets/patrick-selby-profile.webp" alt="Patrick Ennin Selby" width="96" height="96" style="border-radius: 50%;">
+
 Hey there! I’m Patrick Ennin Selby — a passionate cybersecurity learner on a mission to help *everyone* stay safe in our digital world.
 
 We all use the internet every day — from social media to banking to streaming our favorite shows. But with that convenience comes risk. That’s why I created **Selby’s Cyber Notes**: a place where I share simple, smart, and real tips that anyone can understand and act on.
